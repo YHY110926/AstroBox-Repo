@@ -1,4 +1,4 @@
- =$	�P�����K���FM��_`Z�9q�s�
+ `�/`̙�I[�ws8�}.I���t�R�A����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4211,9 +4211,6 @@ xmrw5xringZxmrw6p�
 io.github.wildchiken.inkblocks墨团消消块	quick_app"
 Wildchiken*InkBlocks_AstroBox_Release2223d9b2:media/icon.pngBmedia/cover.webpJ游戏J离线J消除RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand2fa53803:media/show_icon.pngBmedia/cover-1.pngJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
-xmrw5xringZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.Dreamqiu.seconds60秒避难所	quick_app"
 Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds210eab74:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiZxmrw5Z
@@ -4859,7 +4856,7 @@ force_paidp�
 com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds2bba9608:media/logo.pngBmedia/cover-v1.5.0.webpJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
-979858559393代理人档案相册表盘	watchface"Stoentag000*EriduArchieves_watchface2f020954:media/图标.pngBmedia/头图.webpJ	绝区零J相册表盘J付费J	自定义J	米哈游RxiaomiZxmb9pZxmb10pb
+979858559393代理人档案相册表盘	watchface"Stoentag000*EriduArchieves_watchface2142b48a:media/图标.pngBmedia/头图.webpJ	绝区零J相册表盘J付费J	自定义J	米哈游RxiaomiZxmb9pZxmb10pb
 force_paidp�
 979894656719
 小宠Flip	watchface"myyouhh*astrobox-resource-9798946567192094f38e:media/033.webpBmedia/98845.webpJ小宠校园J小宠樱桃J可爱J萌宠J交互J抽卡J	卡片机J	数字卡J	炫彩卡J运势RxiaomiZxmrw5Z
@@ -4941,4 +4938,7 @@ force_paidp�
 force_paidp�
 com.naoh.wymusicwymusic	quick_app"CHEN-EXE*"astrobox-resource-com-naoh-wymusic2d2a1f1b:media/wymusic.pngBmedia/mastergo_vela (2).pngJ	网易云J音乐播放J小米手环音乐播放J小米手环9ProJ小米手环10ProRxiaomiZxmb10pZxmb9pp�
 com.chaik.teaegg茶叶蛋大冒险	quick_app"	kuioChaik*com.teaegg.band2ce0903f:media/茶叶蛋图标.webpBmedia/image (5).webpJ小米手环J游戏J茶叶蛋大冒险J解谜J休闲RxiaomiZxmb11Zxmb10Zxmb9Zxmb10nfcb
-force_paidp
+force_paidp�
+com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand2d13b621:media/画板 144.webpBmedia/cover-1.webpJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
+xmrw5xringZxmb9Zxmb9pZ
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
